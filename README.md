@@ -19,9 +19,9 @@ Rather than pinning multiple individual repositories, this dashboard dynamically
 <!-- SUMMARY:START -->
 ## 📊 Consolidated Progress
 
-> ### 🏆 **Grand Total: 976 coding challenges completed!**
+> ### 🏆 **Grand Total: 978 coding challenges completed!**
 >
-> - **Advent of Code**: 120/224 parts (53.6%)
+> - **Advent of Code**: 122/224 parts (54.5%)
 > - **Codyssi**: 55/66 parts (83.3%)
 > - **Everybody Codes**: 116/198 parts (58.6%)
 > - **Flip Flop Codes**: 45/57 parts (78.9%)
@@ -31,7 +31,7 @@ Rather than pinning multiple individual repositories, this dashboard dynamically
 
 ### [🎄 Advent of Code](https://github.com/LorranSutter/advent-of-code)
 
-> **Overall: 120/224 parts solved (54%)**
+> **Overall: 122/224 parts solved (54%)**
 
 ### [2022](https://github.com/LorranSutter/advent-of-code/tree/main/2022/)
 
@@ -51,7 +51,7 @@ Rather than pinning multiple individual repositories, this dashboard dynamically
 
 ### [2026](https://github.com/LorranSutter/advent-of-code/tree/main/2026/)
 
-`████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **4/50** parts solved (8%)
+`██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **6/50** parts solved (12%)
 
 ---
 
